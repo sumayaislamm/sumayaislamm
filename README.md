@@ -1,48 +1,48 @@
 <samp>
 
-# sumaya islam
+# sumaya islam_
 
 **full-stack developer** / ai enthusiast
 
+> I studied how language works. Now I build with it.
+
 [github](https://github.com/sumayaislamm) · [linkedin](https://www.linkedin.com/in/sumayaislamm/) · [email](mailto:sheikhsumaya622@gmail.com)
 
-<br/>
+---
 
 ### `~/about`
 
-I build modern, scalable and intuitive web applications.<br/>
-My background in English Language, Literature & Linguistics shapes how I work: analytical, creative, detail-first.
-
-```yaml
-building  : full-stack web applications
-exploring : [ AI, LLMs, AI-powered products ]
-values    : [ clean code, thoughtful UI, continuous growth ]
-open_to   : [ remote roles, meaningful collaborations ]
+```ts
+const sumaya = {
+  background : "English Language, Literature & Linguistics",
+  builds     : "modern, scalable, intuitive web apps",
+  exploring  : ["AI", "LLMs", "AI-powered products"],
+  cares      : ["clean code", "thoughtful UI", "continuous growth"],
+  openTo     : ["remote roles", "meaningful collaborations"],
+};
 ```
 
 ### `~/stack`
 
-| layer      | tools                                               |
-| :--------- | :-------------------------------------------------- |
-| `frontend` | React · Next.js · TypeScript · JavaScript · Tailwind CSS |
-| `backend`  | Node.js · Express.js · REST APIs · JWT              |
-| `data`     | PostgreSQL · MongoDB · Prisma                       |
-| `tooling`  | Git · GitHub · Postman · Figma                      |
+```text
+frontend   react · next.js · typescript · javascript · tailwind
+backend    node.js · express.js · rest apis · jwt
+data       postgresql · mongodb · prisma
+tooling    git · github · postman · figma
+```
 
 ### `~/focus`
 
-`full-stack engineering` `ai & llms` `next.js` `system design` `open source`
-
-### `~/activity`
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sumayaislamm&theme=transparent&hide_border=true" width="65%" alt="GitHub streak" />
-</p>
+```text
+linguistics ──▶ full-stack engineering ──▶ ai & llm products
+                 next.js · system design · open source
+```
 
 ---
 
 <p align="center">
-  <code>$ git commit -m "building. learning. shipping."</code>
+  <code>$ git commit -m "building. learning. shipping."</code><br/>
+  <sub>one commit at a time.</sub>
 </p>
 
 </samp>
