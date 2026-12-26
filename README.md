@@ -1,62 +1,48 @@
-# Sumaya Islam
+<samp>
 
-<h3 align="center">FULL-STACK DEVELOPER · AI ENTHUSIAST</h3>
+# sumaya islam
 
-<p align="center">
-  Building thoughtful digital experiences with modern web technologies.
-</p>
+**full-stack developer** / ai enthusiast
 
-<p align="center">
-  <a href="https://github.com/sumayaislamm">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/sumayaislamm/">LinkedIn</a> ·
-  <a href="mailto:sheikhsumaya622@gmail.com">sheikhsumaya622@gmail.com</a>
-</p>
+[github](https://github.com/sumayaislamm) · [linkedin](https://www.linkedin.com/in/sumayaislamm/) · [email](mailto:sheikhsumaya622@gmail.com)
 
----
+<br/>
 
-### ABOUT
+### `~/about`
 
-I'm a developer passionate about building modern, scalable, and intuitive web applications.
+I build modern, scalable and intuitive web applications.<br/>
+My background in English Language, Literature & Linguistics shapes how I work: analytical, creative, detail-first.
 
-With a background in English Language, Literature & Linguistics and a growing foundation in software engineering, I bring a blend of analytical thinking, creativity, and attention to detail to every project.
+```yaml
+building  : full-stack web applications
+exploring : [ AI, LLMs, AI-powered products ]
+values    : [ clean code, thoughtful UI, continuous growth ]
+open_to   : [ remote roles, meaningful collaborations ]
+```
 
-- Building full-stack web applications
-- Exploring AI, LLMs, and AI-powered products
-- Focused on clean code, thoughtful UI, and continuous growth
-- Open to remote opportunities and meaningful collaborations
+### `~/stack`
 
-### TECH
+| layer      | tools                                               |
+| :--------- | :-------------------------------------------------- |
+| `frontend` | React · Next.js · TypeScript · JavaScript · Tailwind CSS |
+| `backend`  | Node.js · Express.js · REST APIs · JWT              |
+| `data`     | PostgreSQL · MongoDB · Prisma                       |
+| `tooling`  | Git · GitHub · Postman · Figma                      |
 
-**Frontend**  
-React · Next.js · TypeScript · JavaScript · Tailwind CSS
+### `~/focus`
 
-**Backend**  
-Node.js · Express.js · REST APIs · JWT
+`full-stack engineering` `ai & llms` `next.js` `system design` `open source`
 
-**Database & ORM**  
-PostgreSQL · MongoDB · Prisma
-
-**Tools**  
-Git · GitHub · Postman · Figma
-
-### CURRENT FOCUS
-
-`Full-Stack Engineering` · `AI & LLMs` · `Next.js` · `System Design` · `Open Source`
-
-### GITHUB
+### `~/activity`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumayaislamm&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumayaislamm&layout=compact&hide_border=true&theme=transparent" width="40%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sumayaislamm&theme=transparent&hide_border=true" width="65%" />
+  <img src="https://streak-stats.demolab.com?user=sumayaislamm&theme=transparent&hide_border=true" width="65%" alt="GitHub streak" />
 </p>
 
 ---
 
 <p align="center">
-  <b>Building. Learning. Shipping.</b><br/>
-  <sub>One commit at a time.</sub>
+  <code>$ git commit -m "building. learning. shipping."</code>
 </p>
+
+</samp>
