@@ -1,48 +1,42 @@
-<samp>
+<div align="center">
 
-# sumaya islam_
+# Hi, I’m Sumaya 👋
 
-**full-stack developer** / ai enthusiast
+### Full-Stack Developer · AI Enthusiast
 
-> I studied how language works. Now I build with it.
+*From studying language to building with code.*
 
-[github](https://github.com/sumayaislamm) · [linkedin](https://www.linkedin.com/in/sumayaislamm/) · [email](mailto:sheikhsumaya622@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sumayaislamm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sumayaislamm/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sheikhsumaya622@gmail.com)
 
----
+</div>
 
-### `~/about`
+## 🌱 My story
 
-```ts
-const sumaya = {
-  background : "English Language, Literature & Linguistics",
-  builds     : "modern, scalable, intuitive web apps",
-  exploring  : ["AI", "LLMs", "AI-powered products"],
-  cares      : ["clean code", "thoughtful UI", "continuous growth"],
-  openTo     : ["remote roles", "meaningful collaborations"],
-};
-```
+My background is in **English Language, Literature & Linguistics**. Today I build modern, scalable and intuitive web apps, with a focus on clean code and thoughtful UI.
 
-### `~/stack`
+## 🛠️ What I work with
 
-```text
-frontend   react · next.js · typescript · javascript · tailwind
-backend    node.js · express.js · rest apis · jwt
-data       postgresql · mongodb · prisma
-tooling    git · github · postman · figma
-```
+| Area | Tools |
+|---|---|
+| 🎨 **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| ⚙️ **Backend** | Node.js, Express.js, REST APIs, JWT |
+| 🗄️ **Database** | PostgreSQL, MongoDB, Prisma |
+| 🧰 **Tools** | Git, GitHub, Postman, Figma |
 
-### `~/focus`
+## 🔭 Currently exploring
 
-```text
-linguistics ──▶ full-stack engineering ──▶ ai & llm products
-                 next.js · system design · open source
-```
+- 🤖 AI, LLMs and AI-powered products
+- 🏗️ System design
+- 🌍 Open source
+
+## 🤝 Let’s connect
+
+I’m open to **remote roles** and **meaningful collaborations**. Say hello by [email](mailto:sheikhsumaya622@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/sumayaislamm/).
 
 ---
 
-<p align="center">
-  <code>$ git commit -m "building. learning. shipping."</code><br/>
-  <sub>one commit at a time.</sub>
-</p>
-
-</samp>
+<div align="center">
+<sub>✨ Building, learning and shipping.</sub>
+</div>
